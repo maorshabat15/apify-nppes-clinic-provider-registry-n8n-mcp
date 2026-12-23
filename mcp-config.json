@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "apify-nppes-clinic-provider-registry": {
+      "url": "https://mcp.apify.com/?actors=maor-data-labs/nppes-clinic-provider-registry",
+      "headers": {
+        "Authorization": "Bearer <YOUR_APIFY_TOKEN>"
+      }
+    },
+    "apify-nppes-clinic-provider-registry-local": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "maor-data-labs/nppes-clinic-provider-registry"
+      ],
+      "env": {
+        "APIFY_TOKEN": "<YOUR_APIFY_TOKEN>"
+      }
+    }
+  }
+}
