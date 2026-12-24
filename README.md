@@ -20,44 +20,49 @@ Real example record (from a live run):
 
 ```json
 {
-  "npi": "1437665551",
+  "npi": "1265896096",
   "entityType": "organization",
-  "organizationName": "ONCOLOGY PHARMACY SERVICES INC.",
-  "primaryTaxonomy": "Pharmacy, Community/Retail Pharmacy",
-  "taxonomyCode": "3336C0003X",
-  "licenseNumber": "31739",
+  "organizationName": "AUSTIN REGIONAL CLINIC, PA",
+  "primaryTaxonomy": "Durable Medical Equipment & Medical Supplies",
+  "taxonomyCode": "332B00000X",
+  "licenseNumber": "E1535",
   "licenseState": "TX",
   "practiceAddress": {
-    "line1": "13215 DOTSON RD STE 300",
-    "city": "HOUSTON",
+    "line1": "6835 AUSTIN CENTER BLVD",
+    "city": "AUSTIN",
     "state": "TX",
-    "postalCode": "77070-4535",
+    "postalCode": "78731-3166",
     "country": "US"
   },
   "mailingAddress": {
-    "line1": "PO BOX 731145",
-    "city": "DALLAS",
+    "line1": "6210 E US HWY 290",
+    "line2": "SUITE 420 - CREDENTIALING",
+    "city": "AUSTIN",
     "state": "TX",
-    "postalCode": "75373-1145",
+    "postalCode": "78723-1098",
     "country": "US"
   },
-  "phone": "832-996-4029",
-  "fax": "469-467-2535",
+  "phone": "512-346-6611",
+  "fax": "512-406-7312",
   "authorizedOfficial": {
-    "name": "Todd Bivona",
-    "title": "Revenue Cycle Manager",
-    "phone": "9729978103"
+    "name": "Anas Daghestani",
+    "title": "CEO/President",
+    "phone": "5122315500"
   },
-  "enumerationDate": "2017-12-27",
-  "lastUpdated": "2020-10-10",
-  "scrapedAt": "2026-12-23T02:26:33.892Z",
-  "enrichedAt": "2026-12-23T02:26:51.881Z",
+  "enumerationDate": "2016-04-07",
+  "lastUpdated": "2019-02-20",
+  "scrapedAt": "2026-12-24T01:09:33.710Z",
+  "enrichedAt": "2026-12-24T01:09:36.094Z",
   "enrichmentStatus": "ok",
-  "domain": "oncologypharmacy.com",
-  "website": "https://oncologypharmacy.com/",
+  "domain": "austinregionalclinic.com",
+  "website": "https://www.austinregionalclinic.com/",
   "phones": [
-    "305-794-1375"
-  ]
+    "512-272-4636",
+    "800-538-9543",
+    "512-407-8686"
+  ],
+  "linkedinUrl": "https://www.linkedin.com/company/austin-regional-clinic",
+  "contactPageUrl": "https://www.austinregionalclinic.com/patient-guide/phone-directory"
 }
 ```
 
